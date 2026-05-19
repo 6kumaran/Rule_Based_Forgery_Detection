@@ -1,0 +1,12 @@
+filename,ground_truth,classification,final_score,ela_score,copy_move_score,metadata_score,suspicious_regions,avg_region_area,total_region_area
+image_1.jpg,authentic,Authentic,9.56,41.31,0,0,3,2174.0,6522.0
+image_2.jpg,authentic,Authentic,5.15,15.34,0,0,0,0,0
+image_3.jpg,authentic,Authentic,0.95,4.41,0,0,0,0,0
+image_4.jpg,authentic,Authentic,7.94,27.5,0,0,0,0,0
+image_5.jpg,authentic,Authentic,7.67,32.55,0,0,0,0,0
+image_6.jpg,authentic,Authentic,3.83,12.19,0,0,0,0,0
+image_7.jpg,authentic,Authentic,6.11,20.7,0,0,7,1197.857142857143,8385.0
+image_1.jpg,tampered,Authentic,14.97,50.7,0,0,8,1507.75,12062.0
+image_2.jpg,tampered,Authentic,7.91,34.79,0,0,0,0,0
+image_3.jpg,tampered,Authentic,6.65,25.24,0,0,0,0,0
+image_4.jpg,tampered,Suspicious,11.28,31.7,0,0,12,3011.125,36133.5
